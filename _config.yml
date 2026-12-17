@@ -113,9 +113,9 @@ assets:
 
 # PWA 与离线阅读
 pwa:
-  enabled: true
+  enabled: false
   cache:
-    enabled: true
+    enabled: false
     deny_paths:
 
 # 每页文章数量
